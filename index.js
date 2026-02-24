@@ -105,8 +105,8 @@ const createRouterCrud = (nameResource, nameCollection) => {
 // ==========================================
 
 app.use('/productos', createRouterCrud('Producto', collections.productos))
-app.use('/clientes', createRouterCrud('Cliente', collections.clientes))
-app.use('/pedidos', createRouterCrud('Pedidos', collections.pedidos))
+app.use('/categorias', createRouterCrud('Categoria', collections.categorias))
+
 
 
 // MIDDLEWARE DE ERRORES GLOBALES
